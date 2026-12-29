@@ -2,8 +2,9 @@
 title: "The bridge in the cedars"
 date: "2026-10-04"
 excerpt: "A familiar trail in the Cascade foothills sounds different after the first good rain of autumn."
-coverImage: "/forest.svg"
-coverAlt: "A wooden footbridge over a creek in a deep green forest"
+coverImage:
+  src: "/forest.svg"
+  alt: "A wooden footbridge over a creek in a deep green forest"
 tags:
   - Forest
   - Washington

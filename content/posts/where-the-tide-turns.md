@@ -2,8 +2,9 @@
 title: "Where the tide turns"
 date: "2026-11-18"
 excerpt: "At Cape Meares, the sea draws back long enough to reveal a second coastline under our feet."
-coverImage: "/coast.svg"
-coverAlt: "Amber cliffs and an offshore rock in the surf off the Oregon coast"
+coverImage:
+  src: "/coast.svg"
+  alt: "Amber cliffs and an offshore rock in the surf off the Oregon coast"
 tags:
   - Coast
   - Oregon
