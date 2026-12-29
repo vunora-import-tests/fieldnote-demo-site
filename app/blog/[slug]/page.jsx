@@ -25,7 +25,14 @@ export default async function Article({ params }) {
   return (
     <article className="wrap article">
       <header>
-        <PostDate date={post.date} />
+        <div className="story-meta">
+          <PostDate date={post.date} />
+          {Array.isArray(post.tags) && post.tags.length > 0 && (
+            <ul aria-label="Tags">
+              {post.tags.map(tag => <li key={tag}>{tag}</li>)}
+            </ul>
+          )}
+        </div>
         <h1>{post.title}</h1>
         <p>{post.excerpt}</p>
       </header>
